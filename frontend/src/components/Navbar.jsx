@@ -46,7 +46,6 @@ export default function Navbar() {
                 </div>
             </div>
 
-            
             {open && (
                 <div className="md:hidden bg-white px-2 pt-2 pb-3 space-y-1 shadow">
                     <Link href="/browse" className="block px-3 py-2 rounded hover:bg-blue-100">Browse</Link>
